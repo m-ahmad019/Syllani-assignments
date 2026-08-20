@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 1. Ensure the link has position relative so the underline aligns to it */
+        .navbar a {
+            position: relative;
+            text-decoration: none;
+            color: #333;
+            padding: 10px 0;
+        }
+
+        /* 2. Create the hidden underline using a pseudo-element */
+        .navbar a::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            /* Start completely hidden */
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: #007bff;
+            /* Color of your underline */
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+            /* Controls animation speed */
+        }
+
+        /* 3. Reveal the underline on hover */
+        .navbar a:hover::after {
+            transform: scaleX(1);
+            /* Expand to full width */
+            transform-origin: bottom left;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: #e8e5db;
+            ;
+            height: 100px;
+            position: fixed;
+            width: 100%;
+        }
+
+        .end ul {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            gap: 35px;
+        }
+
+        .end ul li {
+            list-style: none;
+            color: white;
+        }
+
+        .end ul li a {
+            color: orangered;
+            text-decoration: none;
+            font-size: 25px;
+        }
+        .main {
+    /* margin-top: 100px; */
+    height: 70vh;
+   padding-top: 100px;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #272727;
+}
+.main button{
+    margin-top: 50px;
+    height: 50px;
+    width: 15vw;
+    background-color: rgb(181, 155, 92);
+    border: none;
+    border-radius: 10px;
+}
+.main button p{
+    font-size: 16px;
+    color: white;
+}
+.images {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;       /* centers the grid */
+    
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.images img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+/* Zoom when mouse moves over image */
+.images img:hover {
+    transform: scale(1.08);
+}
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="start"> <img src="logo_bhh_sort.webp" alt="" style="height: 80px;"></div>
+        <div class="end">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">The Hotel</a></li>
+                <li><a href="rooms.html">Our Rooms</a></li>
+               
+            </ul>
+        </div>
+
+    </div>
+
+
+    <div class="main">
+        <h1 style ="font-weight: 600; font-size: 72px; color: 
+rgb(221, 211, 188); line-height: 86px;" >Our rooms</h1>
+        <h2 style ="line-height: 47px; font-size: 39px;font-weight: 600; color: 
+rgb(242, 237, 225);" >Spend the night in the heart of Bergen</h2>
+        <p style="color: rgb(255, 255, 255); font-size: 18px; line-height: 27px; font-weight: 400; text-align: center;"> All our rooms have one thing in common – they are designed to ensure that your stay with us as relaxing and
+            comfortable as possible.</p>
+        <button><p>Book Your Room</p></button>
+    </div>
+
+<div class="images">
+
+    <div class="image-box">
+        <img src="rooms pictuees/images (1).jpeg" alt="">
+    </div>
+
+    <div class="image-box">
+        <img src="rooms pictuees/images (2).jpeg" alt="">
+    </div>
+
+    <div class="image-box">
+        <img src="rooms pictuees/images (3).jpeg" alt="">
+    </div>
+
+    <div class="image-box">
+        <img src="rooms pictuees/images (4).jpeg" alt="">
+    </div>
+
+    <div class="image-box">
+        <img src="rooms pictuees/images (5).jpeg" alt="">
+    </div>
+
+    <div class="image-box">
+        <img src="rooms pictuees/images.jpeg" alt="">
+    </div>
+
+</div>
+
+
+
+
+</body>
+
+</html>

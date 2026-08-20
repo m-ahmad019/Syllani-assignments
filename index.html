@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* 1. Ensure the link has position relative so the underline aligns to it */
+.navbar a {
+  position: relative;
+  text-decoration: none;
+  color: #333;
+  padding: 10px 0;
+}
+
+/* 2. Create the hidden underline using a pseudo-element */
+.navbar a::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0); /* Start completely hidden */
+  height: 1px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff; /* Color of your underline */
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out; /* Controls animation speed */
+}
+
+/* 3. Reveal the underline on hover */
+.navbar a:hover::after {
+  transform: scaleX(1); /* Expand to full width */
+  transform-origin: bottom left;
+}
+
+        .navbar{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: #e8e5db;
+            height: 100px;
+            position: fixed;
+            width: 100%;
+        }
+        .end ul{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            gap: 35px;
+        }
+        .end ul li{
+           list-style: none;
+           color: white;
+        }
+        .end ul li a{
+            color: orangered;
+             text-decoration: none;
+             font-size: 25px;
+        }
+        
+  .main {
+    height: 90vh;
+    background-image: url("backround.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+/* border-image-width: 10px; */
+}
+.main h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 300px;
+    /* margin-top: 50px; */
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    gap: 20px
+    ;
+}
+button{
+    height: 45px;
+    width: 100px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+  .btn-1 {
+    background-color: rgb(209, 185, 128);
+}
+
+.btn-1:hover {
+    background-color: rgb(76, 68, 50);
+    color: black;
+}
+.btn-2{
+    color: black;
+}
+  .btn-2:hover{
+    background-color: black;
+    color: white;
+  }    
+  .hero{
+    height: 90vh;
+    background-color: #e8e5db;;
+  }
+  .top{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    padding-top: 90px;
+  }
+  .top p {
+    color: rgb(143, 139, 136);
+    font-size: 23px;
+  }
+  .cards{
+    display: flex;
+/* text-align: center; */
+justify-content: center;
+align-items: center;
+gap: 25px;
+padding-top: 50px;
+background-color: #e8e5db;;
+  }
+  .card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 40vh;
+    width: 25vw;
+    gap: 15px;
+    border: 0.5px solid black;
+    background-color: white;
+    /* text-align: center; */
+    border-radius: 10px;
+  }
+    </style>
+</head>
+<body>
+   <div class="navbar">
+    <div class="start"> <img src="logo_bhh_sort.webp" alt="" style="height: 80px;"></div>
+    <div class="end">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="about.html">The Hotel</a></li>
+            <li><a href="#">Our Rooms</a></li>
+            
+        </ul>
+    </div>
+   
+   </div> 
+
+
+   <div class="main">
+<h1>Explore The Heart Of bergon</h1>
+<!-- <img src="backroun.avif" alt=""> -->
+ <div class="btn">
+    <button class="btn-1" >Book Now </button>
+    <button class="btn-2" >Contact Us</button>
+ </div>
+   </div>
+
+
+
+   <div class="hero">
+    <div class="top">
+    <h1>Welcome to our Boutique hotel</h1>
+    <p>A unique hotel experience in Bergen.</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h2>Unique and personal</h2>
+            <p>Our wish is to offer you a unique and more personal hotel experience. We want you to feel at home when you’re staying at our hotel – that means we go the extra mile to ensure your needs and wants are fulfilled. If you need anything, we stand ready to assist.</p>
+            <span>Read more about the hotel</span>
+        </div>
+        <div class="card">
+            <h2>The extra mile</h2>
+            <p>Our focus is on delivering that little extra that makes your stay with us memorable. Our guests can enjoy free admission to the Vikinghallen fitness center as well as excellent discounts on selected restaurants and bars in Bergen. Inquire in the lobby for more information.</p>
+            <span>Experience Bergen by bike.</span>
+        </div>
+        <div class="card">
+            <h2>Transport and parking</h2>
+            <p>The airport express coach – and most other buses in Bergen – have stops by Bryggen, no more than a couple of minutes walk from the hotel. Just around the corner you will also find Rosenkrants parking garage. If you prefer vertical travel to horizontal, there’s always the Fløyen Funicular just down the street.</p>
+        </div>
+    </div>
+</body>
+</html>
